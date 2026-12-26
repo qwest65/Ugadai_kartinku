@@ -27,7 +27,7 @@
 
 ## Игра с флешки, без интернета
 
-1. На сайте в меню нажмите **«Скачать на флешку»**. Скачается `Ugadai-po-kartinke.zip` (около 32 МБ).
+1. На сайте в меню нажмите **«Скачать на флешку»**. Скачается `Ugadai-po-kartinke.zip` (около 33 МБ).
 2. **Распакуйте** архив и скопируйте папку «Угадай-по-картинке» на флешку.
 3. На нужном компьютере откройте из папки `index.html` в Edge или Chrome.
 
@@ -66,11 +66,11 @@
 
 ```js
 // ответ текстом: слайд нарисуется сам
-{ image: "assets/images/film/9.jpg", answer: "Ёлки" },
+{ image: "assets/images/kino/9.jpg", answer: "Ёлки" },
 
 // ответ картинкой
 { image: "assets/images/dish/33.jpg", answerImage: "assets/images/dish/33-answer.jpg", answer: "Оливье" },
 
 // без ответа
-{ image: "assets/images/song/15.jpg" },
+{ image: "assets/images/pesni/15.jpg" },
 ```
