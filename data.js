@@ -47,7 +47,7 @@ const GAME_DATA = {
       { image: "assets/images/song/7.jpg", answer: "Снегири" },
       { image: "assets/images/song/8.jpg", answer: "Снег кружится" },
       { image: "assets/images/song/9.jpg", answer: "Потолок ледяной, дверь скрипучая" },
-      { image: "assets/images/song/10.jpg", answer: "Почему так жесток снег?" },
+      { image: "assets/images/song/10.jpg", answer: "Почему так жесток снег" },
       { image: "assets/images/song/11.jpg", answer: "Зимняя вишня" },
       { image: "assets/images/song/12.jpg", answer: "Маленькой ёлочке холодно зимой" },
       { image: "assets/images/song/13.jpg", answer: "В лесу родилась ёлочка" },

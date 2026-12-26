@@ -56,6 +56,8 @@ h2.festive { font-size: clamp(40px, 10vmin, 110px); }
 .text-answer .festive { font-size: 11cqw; }
 .text-answer .festive.long { font-size: 8.4cqw; }
 .badge { position: absolute; top: 14px; left: 50%; transform: translateX(-50%); padding: 6px 20px; border-radius: 10px; background: rgba(6, 21, 41, .85); font-weight: 700; font-size: clamp(16px, 2.6vmin, 28px); white-space: nowrap; }
+/* Подпись «Ответ» в правом верхнем углу картинки (слайды с ответами 16:9) */
+.answer-mark { position: absolute; top: calc((100cqh - min(100cqh, 56.25cqw)) / 2 + 2.2cqmin); right: calc((100cqw - min(100cqw, 177.78cqh)) / 2 + 2.2cqmin); padding: .25em .8em; border: 2px solid var(--gold); border-radius: 10px; background: var(--red); font-weight: 700; font-size: clamp(14px, 4cqmin, 46px); line-height: 1.3; box-shadow: 0 4px 14px rgba(0, 0, 0, .5); }
 .missing { padding: 24px; text-align: center; }
 
 .bar { position: relative; display: flex; align-items: center; gap: 10px; padding: 10px max(12px, env(safe-area-inset-right)) 10px max(12px, env(safe-area-inset-left)); background: rgba(6, 21, 41, .7); }

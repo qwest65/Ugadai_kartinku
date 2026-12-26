@@ -100,6 +100,13 @@ function render() {
     stage.append(badge);
   }
 
+  if (slide.type === "answer") {
+    const mark = document.createElement("div");
+    mark.className = "answer-mark";
+    mark.textContent = "Ответ";
+    stage.append(mark);
+  }
+
   $("backdrop").style.backgroundImage = `url("${slide.image || "assets/images/answer-bg.jpg"}")`;
   $("counter").textContent = slide.number ? `${slide.number} из ${total}` : "";
   $("progress").style.width = (slide.number / total) * 100 + "%";
