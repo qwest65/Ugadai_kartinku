@@ -47,7 +47,7 @@ const GAME_DATA = {
       { image: "assets/images/song/7.jpg", answer: "Снегири" },
       { image: "assets/images/song/8.jpg", answer: "Снег кружится" },
       { image: "assets/images/song/9.jpg", answer: "Потолок ледяной, дверь скрипучая" },
-      { image: "assets/images/song/10.jpg" }, // мороз тянет кота за хвост: допишите answer: "Название"
+      { image: "assets/images/song/10.jpg", answer: "Почему так жесток снег?" },
       { image: "assets/images/song/11.jpg", answer: "Зимняя вишня" },
       { image: "assets/images/song/12.jpg", answer: "Маленькой ёлочке холодно зимой" },
       { image: "assets/images/song/13.jpg", answer: "В лесу родилась ёлочка" },
@@ -113,6 +113,21 @@ const GAME_DATA = {
       { image: "assets/images/dish/30.jpg", answerImage: "assets/images/dish/30-answer.jpg", answer: "Сосиска в тесте" },
       { image: "assets/images/dish/31.jpg", answerImage: "assets/images/dish/31-answer.jpg", answer: "Пирожок с капустой" },
       { image: "assets/images/dish/32.jpg", answerImage: "assets/images/dish/32-answer.jpg", answer: "Салат Цезарь" },
+    ],
+  },
+
+  cipher: {
+    title: "Разгадай шифр",
+    cover: "assets/images/cipher/cover.jpg",
+    items: [
+      { image: "assets/images/cipher/1.jpg", answerImage: "assets/images/cipher/1-answer.jpg", answer: "Шар" },
+      { image: "assets/images/cipher/2.jpg", answerImage: "assets/images/cipher/2-answer.jpg", answer: "Иней" },
+      { image: "assets/images/cipher/3.jpg", answerImage: "assets/images/cipher/3-answer.jpg", answer: "Мешок" },
+      { image: "assets/images/cipher/4.jpg", answerImage: "assets/images/cipher/4-answer.jpg", answer: "Чудо" },
+      { image: "assets/images/cipher/5.jpg", answerImage: "assets/images/cipher/5-answer.jpg", answer: "Ель" },
+      { image: "assets/images/cipher/6.jpg", answerImage: "assets/images/cipher/6-answer.jpg", answer: "Свеча" },
+      { image: "assets/images/cipher/7.jpg", answerImage: "assets/images/cipher/7-answer.jpg", answer: "Санки" },
+      { image: "assets/images/cipher/8.jpg", answerImage: "assets/images/cipher/8-answer.jpg", answer: "Год" },
     ],
   },
 };
