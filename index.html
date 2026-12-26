@@ -7,7 +7,6 @@
   <meta name="description" content="Игра для компании: угадайте фильм, песню, фразу или блюдо по картинке.">
   <title>Угадай по картинке</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
-  <link rel="preload" href="assets/fonts/yeseva-one-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,7 +14,11 @@
   <main id="menu" class="screen menu">
     <h1 class="festive">Угадай по картинке</h1>
     <div id="modes" class="modes"></div>
-    <button id="mix" class="btn btn-main" type="button"></button>
+    <div class="row">
+      <button id="mix" class="btn btn-main" data-mode="mix" type="button"></button>
+      <button id="download" class="btn" type="button">Скачать на флешку</button>
+    </div>
+    <p class="hint">Пульт: ∨ начать, ∧ выбрать раздел, □ на весь экран. Все клавиши: H</p>
   </main>
 
   <!-- Игра -->
@@ -37,12 +40,27 @@
     <h2 class="festive">Игра окончена!</h2>
     <p id="endText"></p>
     <div class="row">
-      <button id="again" class="btn btn-main" type="button">Сыграть ещё раз</button>
+      <button id="nextMode" class="btn btn-main" type="button"></button>
+      <button id="again" class="btn" type="button">Сыграть ещё раз</button>
       <button id="endMenu" class="btn" type="button">В меню</button>
     </div>
   </section>
 
+  <!-- Справка по клавишам (H) и чёрный экран (B) -->
+  <div id="help" class="help" hidden>
+    <dl>
+      <dt>∨ (PageDown), пробел, →</dt><dd>дальше; в меню начать раздел</dd>
+      <dt>∧ (PageUp), Backspace, ←</dt><dd>назад; в меню выбрать другой раздел</dd>
+      <dt>□ (F5) или F</dt><dd>на весь экран и обратно</dd>
+      <dt>B или точка</dt><dd>чёрный экран</dd>
+      <dt>Esc</dt><dd>в меню</dd>
+      <dt>H</dt><dd>эта справка</dd>
+    </dl>
+  </div>
+  <div id="curtain" class="curtain"></div>
+
   <script src="data.js"></script>
   <script src="app.js"></script>
+  <script src="download.js"></script>
 </body>
 </html>
