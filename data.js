@@ -118,16 +118,16 @@ const GAME_DATA = {
 
   cipher: {
     title: "Разгадай шифр",
-    cover: "assets/images/cipher/cover.jpg",
+    cover: "assets/images/shifr/cover.jpg",
     items: [
-      { image: "assets/images/cipher/1.jpg", answerImage: "assets/images/cipher/1-answer.jpg", answer: "Шар" },
-      { image: "assets/images/cipher/2.jpg", answerImage: "assets/images/cipher/2-answer.jpg", answer: "Иней" },
-      { image: "assets/images/cipher/3.jpg", answerImage: "assets/images/cipher/3-answer.jpg", answer: "Мешок" },
-      { image: "assets/images/cipher/4.jpg", answerImage: "assets/images/cipher/4-answer.jpg", answer: "Чудо" },
-      { image: "assets/images/cipher/5.jpg", answerImage: "assets/images/cipher/5-answer.jpg", answer: "Ель" },
-      { image: "assets/images/cipher/6.jpg", answerImage: "assets/images/cipher/6-answer.jpg", answer: "Свеча" },
-      { image: "assets/images/cipher/7.jpg", answerImage: "assets/images/cipher/7-answer.jpg", answer: "Санки" },
-      { image: "assets/images/cipher/8.jpg", answerImage: "assets/images/cipher/8-answer.jpg", answer: "Год" },
+      { image: "assets/images/shifr/1.jpg", answerImage: "assets/images/shifr/1-answer.jpg", answer: "Шар" },
+      { image: "assets/images/shifr/2.jpg", answerImage: "assets/images/shifr/2-answer.jpg", answer: "Иней" },
+      { image: "assets/images/shifr/3.jpg", answerImage: "assets/images/shifr/3-answer.jpg", answer: "Мешок" },
+      { image: "assets/images/shifr/4.jpg", answerImage: "assets/images/shifr/4-answer.jpg", answer: "Чудо" },
+      { image: "assets/images/shifr/5.jpg", answerImage: "assets/images/shifr/5-answer.jpg", answer: "Ель" },
+      { image: "assets/images/shifr/6.jpg", answerImage: "assets/images/shifr/6-answer.jpg", answer: "Свеча" },
+      { image: "assets/images/shifr/7.jpg", answerImage: "assets/images/shifr/7-answer.jpg", answer: "Санки" },
+      { image: "assets/images/shifr/8.jpg", answerImage: "assets/images/shifr/8-answer.jpg", answer: "Год" },
     ],
   },
 };

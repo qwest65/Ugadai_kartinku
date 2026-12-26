@@ -81,6 +81,7 @@ function render() {
       p.textContent = "Не найден файл: " + slide.image;
       img.replaceWith(p);
     };
+    img.onload = () => img.style.setProperty("--ratio", img.naturalWidth / img.naturalHeight);
     img.src = slide.image;
     stage.append(img);
   } else {

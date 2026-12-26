@@ -79,7 +79,7 @@ B или точка: чёрный экран. Esc: в меню. H: все кла
   }
 
   async function load(name) {
-    const response = await fetch(name);
+    const response = await fetch(name, { cache: "no-cache" }); // не брать старые копии из памяти браузера
     if (!response.ok) throw new Error(name);
     return { name, data: new Uint8Array(await response.arrayBuffer()) };
   }
