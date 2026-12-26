@@ -88,7 +88,7 @@ function render() {
     const text = document.createElement("div");
     box.className = "text-answer";
     text.className = "festive" + (slide.text.length > 20 ? " long" : "");
-    text.textContent = slide.text;
+    text.textContent = slide.text.replace(/ —/g, "\u00a0—"); // тире не переносится в начало строки
     box.append(text);
     stage.append(box);
   }

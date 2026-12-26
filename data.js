@@ -12,7 +12,7 @@
      answer       — ответ текстом. Если answerImage не указан, игра сама
                     нарисует новогодний слайд с этим текстом.
    Если нет ни answer, ни answerImage, ответ не показывается, и после
-   загадки сразу идёт следующая (так сделан раздел «Песня»).
+   загадки сразу идёт следующая.
 
    Файлы кладите в assets/images/<раздел>/. Большие и маленькие буквы в
    именах файлов на GitHub Pages различаются: 1.jpg и 1.JPG — разные файлы.
@@ -34,25 +34,24 @@ const GAME_DATA = {
     ],
   },
 
-  // Песни: ответы не показываются. Чтобы показать, допишите answer: "Название".
   song: {
     title: "Угадай песню",
     cover: "assets/images/song/cover.jpg",
     items: [
-      { image: "assets/images/song/1.jpg" },
-      { image: "assets/images/song/2.jpg" },
-      { image: "assets/images/song/3.jpg" },
-      { image: "assets/images/song/4.jpg" },
-      { image: "assets/images/song/5.jpg" },
-      { image: "assets/images/song/6.jpg" },
-      { image: "assets/images/song/7.jpg" },
-      { image: "assets/images/song/8.jpg" },
-      { image: "assets/images/song/9.jpg" },
-      { image: "assets/images/song/10.jpg" },
-      { image: "assets/images/song/11.jpg" },
-      { image: "assets/images/song/12.jpg" },
-      { image: "assets/images/song/13.jpg" },
-      { image: "assets/images/song/14.jpg" },
+      { image: "assets/images/song/1.jpg", answer: "Пять минут" },
+      { image: "assets/images/song/2.jpg", answer: "Снегири — не гири" },
+      { image: "assets/images/song/3.jpg", answer: "Синий иней" },
+      { image: "assets/images/song/4.jpg", answer: "Яблоки на снегу" },
+      { image: "assets/images/song/5.jpg", answer: "Звенит январская вьюга" },
+      { image: "assets/images/song/6.jpg", answer: "Зимний сад" },
+      { image: "assets/images/song/7.jpg", answer: "Снегири" },
+      { image: "assets/images/song/8.jpg", answer: "Снег кружится" },
+      { image: "assets/images/song/9.jpg", answer: "Потолок ледяной, дверь скрипучая" },
+      { image: "assets/images/song/10.jpg" }, // мороз тянет кота за хвост: допишите answer: "Название"
+      { image: "assets/images/song/11.jpg", answer: "Зимняя вишня" },
+      { image: "assets/images/song/12.jpg", answer: "Маленькой ёлочке холодно зимой" },
+      { image: "assets/images/song/13.jpg", answer: "В лесу родилась ёлочка" },
+      { image: "assets/images/song/14.jpg", answer: "Зима в сердце" },
     ],
   },
 
