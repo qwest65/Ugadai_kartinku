@@ -5,7 +5,7 @@
 (() => {
   const FOLDER = "Угадай-по-картинке/";
   const FILES = [
-    "index.html", "style.css", "app.js", "data.js", "download.js",
+    "index.html", "vedushchiy.html", "style.css", "app.js", "data.js", "download.js",
     "assets/images/answer-bg.jpg",
     "assets/fonts/yeseva-one-cyrillic-400-normal.woff2",
     "assets/fonts/yeseva-one-latin-400-normal.woff2",
@@ -25,6 +25,8 @@
 
 Без пульта: пробел или Enter дальше, Backspace назад, нажатие мышью на картинку дальше.
 B или точка: чёрный экран. Esc: в меню. H: все клавиши.
+
+Ответы для ведущего: файл vedushchiy.html, его можно открыть отдельно или распечатать.
 
 Интернет не нужен.
 `;

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Ответы для ведущего</title>
+  <style>
+    /* Лист собирается сам из data.js: поменяли загадку там, поменялась и здесь */
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; padding: 16px; max-width: 1000px; background: #fff; color: #14202e; font: 16px/1.35 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    h2 { margin: 22px 0 8px; padding-bottom: 4px; border-bottom: 2px solid #c9211e; font-size: 20px; break-after: avoid; }
+    p { margin: 0 0 4px; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .item { display: block; border: 1px solid #b9c3cf; border-radius: 6px; overflow: hidden; break-inside: avoid; cursor: pointer; }
+    .item img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #e9edf2; }
+    .item div { display: flex; gap: 7px; align-items: flex-start; padding: 6px 7px; font-weight: 700; line-height: 1.2; }
+    .item input { flex: none; width: 17px; height: 17px; margin: 1px 0 0; }
+    .item:has(:checked) { opacity: .4; }
+    button { margin-top: 8px; padding: 9px 16px; border: 1px solid #14202e; border-radius: 6px; background: #fff; font: inherit; cursor: pointer; }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print {
+      body { padding: 0; max-width: none; font-size: 10.5pt; }
+      h1 { font-size: 18pt; } h2 { margin: 5mm 0 2mm; font-size: 14pt; }
+      .grid { grid-template-columns: repeat(4, 1fr); gap: 2.5mm; }
+      .item:has(:checked) { opacity: 1; }
+      button { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Ответы для ведущего</h1>
+  <p>Порядок загадок в игре каждый раз новый. Найдите картинку с экрана, под ней ответ. Сыгранное отмечайте галочкой.</p>
+  <p><b>Пульт:</b> ∨ дальше (загадка, потом ответ), ∧ назад, □ на весь экран. <b>Клавиатура:</b> B чёрный экран, Esc в меню.</p>
+  <button id="print" type="button">Распечатать</button>
+  <button id="reset" type="button">Снять все галочки</button>
+  <main id="list"></main>
+
+  <script src="data.js?v=5"></script>
+  <script>
+    const KEY = "ugadai-played";
+    let played = [];
+    try { played = JSON.parse(localStorage.getItem(KEY)) || []; } catch { /* память недоступна */ }
+    const boxes = [];
+    for (const section of Object.values(GAME_DATA)) {
+      const h = document.createElement("h2");
+      h.textContent = `${section.title} (${section.items.length})`;
+      const grid = document.createElement("div");
+      grid.className = "grid";
+      for (const item of section.items) {
+        const card = document.createElement("label"), img = new Image(), row = document.createElement("div");
+        const box = document.createElement("input"), text = document.createElement("span");
+        card.className = "item";
+        img.src = item.image; img.alt = "";
+        box.type = "checkbox"; box.value = item.image; box.checked = played.includes(item.image);
+        text.textContent = item.answer || "ответ не указан";
+        row.append(box, text); card.append(img, row); grid.append(card); boxes.push(box);
+      }
+      document.getElementById("list").append(h, grid);
+    }
+    const save = () => { try { localStorage.setItem(KEY, JSON.stringify(boxes.filter((b) => b.checked).map((b) => b.value))); } catch { /* память недоступна */ } };
+    document.getElementById("list").addEventListener("change", save);
+    document.getElementById("reset").addEventListener("click", () => { boxes.forEach((b) => { b.checked = false; }); save(); });
+    document.getElementById("print").addEventListener("click", () => print());
+  </script>
+</body>
+</html>
